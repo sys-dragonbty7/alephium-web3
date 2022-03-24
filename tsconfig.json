@@ -1,8 +1,8 @@
 {
-  "include": ["lib/**/*"],
+  "include": ["lib/**/*", "cli/**/*"],
   "exclude": ["node_modules", "test"],
   "compilerOptions": {
-    "target": "es5",
+    "target": "esnext",
     "allowJs": true,
     "esModuleInterop": true,
     "allowSyntheticDefaultImports": true,
@@ -11,6 +11,7 @@
     "module": "commonjs",
     "declaration": true,
     "outDir": "dist",
+    "moduleResolution": "node",
     "resolveJsonModule": true
   }
 }

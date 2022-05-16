@@ -19,5 +19,6 @@ along with the library. If not, see <http://www.gnu.org/licenses/>.
 import { IWallet } from './IWallet'
 
 export interface ISigningWallet extends IWallet {
+  encryptedSecretJson: string
   sign(password: string, dataToSign: string): Promise<string>
 }

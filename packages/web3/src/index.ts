@@ -25,6 +25,7 @@ export * from './contract'
 export * from './signer'
 export * from './utils'
 export * from './transaction'
+export * from './token'
 
 export * from './constants'
 export * as web3 from './global'

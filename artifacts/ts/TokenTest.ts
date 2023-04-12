@@ -24,7 +24,7 @@ import {
   ContractInstance,
   getContractEventsCurrentCount,
 } from "@alephium/web3";
-import { default as TokenTestContractJson } from "../token_test.ral.json";
+import { default as TokenTestContractJson } from "../token/token_test.ral.json";
 
 // Custom types for the contract
 export namespace TokenTestTypes {

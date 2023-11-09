@@ -26,10 +26,6 @@ export class StatefulScriptCodec implements Codec<any> {
     type: new ArrayCodec(methodCodec).parser
   })
 
-  static new(): StatefulScriptCodec {
-    return new StatefulScriptCodec()
-  }
-
   encode(input: any): Buffer {
     const script = [...compactUnsignedIntCodec.encode(input.methods.length)]
     for (const method of input.methods.value) {
@@ -44,4 +40,4 @@ export class StatefulScriptCodec implements Codec<any> {
   }
 }
 
-export const statefulScriptCodec = StatefulScriptCodec.new()
+export const statefulScriptCodec = new StatefulScriptCodec()

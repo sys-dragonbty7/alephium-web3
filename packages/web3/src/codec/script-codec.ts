@@ -21,17 +21,14 @@ import { compactUnsignedIntCodec } from './compact-int-codec'
 import { Codec } from './codec'
 import { methodCodec } from './method-codec'
 
+const methodsCodec = new ArrayCodec(methodCodec)
 export class StatefulScriptCodec implements Codec<any> {
   parser = Parser.start().nest('methods', {
-    type: new ArrayCodec(methodCodec).parser
+    type: methodsCodec.parser
   })
 
   encode(input: any): Buffer {
-    const script = [...compactUnsignedIntCodec.encode(input.methods.length)]
-    for (const method of input.methods.value) {
-      script.push(...methodCodec.encode(method))
-    }
-
+    const script = methodsCodec.encode(input.methods.value)
     return Buffer.from(script)
   }
 

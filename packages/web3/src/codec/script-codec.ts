@@ -22,6 +22,7 @@ import { Codec } from './codec'
 import { methodCodec } from './method-codec'
 
 const methodsCodec = new ArrayCodec(methodCodec)
+
 export class ScriptCodec implements Codec<any> {
   parser = Parser.start().nest('methods', {
     type: methodsCodec.parser

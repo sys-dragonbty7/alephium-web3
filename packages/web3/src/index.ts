@@ -31,3 +31,4 @@ export * from './constants'
 export * as web3 from './global'
 
 export * as utils from './utils'
+export * from './debug'

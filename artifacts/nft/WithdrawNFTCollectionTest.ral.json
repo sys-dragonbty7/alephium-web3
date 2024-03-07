@@ -8,7 +8,7 @@
       "amount"
     ],
     "types": [
-      "ByteVec",
+      "INFTCollectionWithRoyalty",
       "U256"
     ],
     "isMutable": [

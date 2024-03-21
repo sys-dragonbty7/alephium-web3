@@ -26,6 +26,7 @@ import {
 } from "@alephium/web3";
 import { default as DeprecatedNFTTest3ContractJson } from "../nft/DeprecatedNFTTest3.ral.json";
 import { getContractByCodeHash } from "./contracts";
+import { Balances, TokenBalance, AllStructs } from "./types";
 
 // Custom types for the contract
 export namespace DeprecatedNFTTest3Types {
@@ -93,7 +94,8 @@ export const DeprecatedNFTTest3 = new Factory(
   Contract.fromJson(
     DeprecatedNFTTest3ContractJson,
     "",
-    "75181639c8575ce108d1ecb0b1b73a373a8652ffe6f5f6621d9f9eee5a0b2eb4"
+    "75181639c8575ce108d1ecb0b1b73a373a8652ffe6f5f6621d9f9eee5a0b2eb4",
+    AllStructs
   )
 );
 

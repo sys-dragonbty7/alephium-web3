@@ -17,11 +17,11 @@ along with the library. If not, see <http://www.gnu.org/licenses/>.
 */
 import { EitherCodec } from './either-codec'
 import { signedIntCodec } from './signed-int-codec'
-import { longCodec } from './long-codec'
+import { timestampCodec } from './timestamp-codec'
 
 describe('Encode & decode either type', function () {
   it('should encode and decode either type', function () {
-    const eitherCodec = new EitherCodec(signedIntCodec, longCodec)
+    const eitherCodec = new EitherCodec(signedIntCodec, timestampCodec)
 
     const signedInt = { either: 0, value: 1000 }
     const encodedSignedInt = eitherCodec.encode(signedInt)

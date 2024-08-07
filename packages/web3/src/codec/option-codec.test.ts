@@ -16,11 +16,11 @@ You should have received a copy of the GNU Lesser General Public License
 along with the library. If not, see <http://www.gnu.org/licenses/>.
 */
 import { OptionCodec } from './option-codec'
-import { signedIntCodec } from './signed-int-codec'
+import { intAs4BytesCodec } from './int-as-4bytes-codec'
 
 describe('Encode & decode options', function () {
   it('should encode and decode options', function () {
-    const optionalStringCodec = new OptionCodec(signedIntCodec)
+    const optionalStringCodec = new OptionCodec(intAs4BytesCodec)
 
     const none = { option: 0 }
     const encodedNone = optionalStringCodec.encode(none)
